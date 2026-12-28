@@ -19,7 +19,7 @@
 
 前端源码在 [`web/`](web/)，可用 Vercel 直接部署：
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fivvvvvvvvvy111%2Fmacro-policy-text-mining-with-ai&project-name=macro-policy-research-hub&repository-name=macro-policy-text-mining-with-ai&root-directory=web)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FChenweihao-quant%2Fmacro-policy-text-mining-with-ai&project-name=macro-policy-research-hub&repository-name=macro-policy-text-mining-with-ai&root-directory=web)
 
 导入时确认 `Root Directory = web`。
 
